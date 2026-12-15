@@ -1,0 +1,69 @@
+.header {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+
+    &__content {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid $color-white;
+    }
+
+    &__logo {
+        height: 24px;
+    }
+
+    &__search {
+        width: 280px;
+        height: 36px;
+        padding: 0 16px;
+        border: 1px solid $color-white;
+        border-radius: $radius;
+        font-size: 14px;
+        color: $color-white;
+        background-color: transparent;
+
+        &::placeholder {
+            color: $color-white;
+        }
+    }
+
+    &__list {
+        display: flex;
+        gap: 32px;
+    }
+
+    &__link {
+        color: $color-white;
+        font-size: 14px;
+        text-decoration: none;
+        transition: $transition;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__content {
+            gap: 12px;
+        }
+
+        &__search {
+            display: none;
+        }
+
+        &__list {
+            gap: 12px;
+        }
+    }
+}

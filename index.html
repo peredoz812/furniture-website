@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерьер</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="center header__content">
+            <img class="header__logo" src="img/logo.svg" alt="Интерьер">
+            <input class="header__search" type="text" placeholder="Поиск">
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__list-item"><a class="header__link" href="catalog.html">Каталог</a></li>
+                    <li class="header__list-item"><a class="header__link" href="cart.html">Корзина</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="center">
+                <div class="hero__content">
+                    <h1 class="hero__title">Всё, чего<br>заслуживает ваш дом</h1>
+                    <p class="hero__subtitle">Наша мебель — ваше отражение</p>
+                    <a href="catalog.html" class="hero__button">Перейти в каталог</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="mebel">
+            <div class="center">
+                <h2 class="mebel__title">Мебель для ...</h2>
+                <div class="mebel__list">
+                    <a class="mebel__card" href="catalog.html">
+                        <img class="mebel__image" src="img/mebel1.png" alt="Мебель для отдыха">
+                        <span class="mebel__label">отдыха</span>
+                    </a>
+
+                    <a class="mebel__card" href="catalog.html">
+                        <img class="mebel__image" src="img/mebel2.png" alt="Мебель для работы">
+                        <span class="mebel__label">работы</span>
+                    </a>
+
+                    <a class="mebel__card mebel__card_small" href="catalog.html">
+                        <img class="mebel__image" src="img/mebel3.png" alt="Мебель для кухни">
+                        <span class="mebel__label">кухни</span>
+                    </a>
+
+                    <a class="mebel__card mebel__card_small" href="catalog.html">
+                        <img class="mebel__image" src="img/mebel4.png" alt="Мебель для детской">
+                        <span class="mebel__label">детской</span>
+                    </a>
+
+                    <a class="mebel__card mebel__card_small" href="catalog.html">
+                        <img class="mebel__image" src="img/mebel5.png" alt="Мебель для ванной">
+                        <span class="mebel__label">ванной</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo">
+            <div class="center">
+                <h2 class="promo__title">Специальные предложения</h2>
+                <div class="promo__list">
+                    <article class="promo__card">
+                        <img class="promo__image" src="img/product1.png" alt="Люстра VODA">
+                        <h3 class="promo__name">Люстра VODA</h3>
+                        <p class="promo__description">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+                        <p class="promo__price">
+                            <span class="promo__price_current">45 000 руб.</span>
+                            <span class="promo__price_old">67 000 руб.</span>
+                        </p>
+                    </article>
+
+                    <article class="promo__card">
+                        <img class="promo__image" src="img/product2.png" alt="Диван RONALD">
+                        <h3 class="promo__name">Диван RONALD</h3>
+                        <p class="promo__description">Модель отличается простотой линий и форм, отсутствием броского декора.</p>
+                        <p class="promo__price">
+                            <span class="promo__price_current">156 000 руб.</span>
+                            <span class="promo__price_old">198 000 руб.</span>
+                        </p>
+                    </article>
+
+                    <article class="promo__card">
+                        <img class="promo__image" src="img/product3.png" alt="Комод VENT">
+                        <h3 class="promo__name">Комод VENT</h3>
+                        <p class="promo__description">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                        <p class="promo__price">
+                            <span class="promo__price_current">34 000 руб.</span>
+                            <span class="promo__price_old">45 000 руб.</span>
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog">
+            <div class="center">
+                <h2 class="catalog__title">Каталог товаров</h2>
+                <div class="catalog__list">
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog1.png" alt="Кровать TATRAN">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Купить в кредит">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="catalog__name">Кровать TATRAN</h3>
+                        <p class="catalog__description">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+                        <p class="catalog__price">120 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog2.png" alt="Кресло VILORA">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Купить в кредит">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="catalog__name">Кресло VILORA</h3>
+                        <p class="catalog__description">Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и приятная на ощупь ткань.</p>
+                        <p class="catalog__price">21 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog3.png" alt="Стол MENU">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Купить в кредит">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="catalog__name">Стол MENU</h3>
+                        <p class="catalog__description">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                        <p class="catalog__price">34 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog4.png" alt="Кресло ASKESTA">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Купить в кредит">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="catalog__name">Кресло ASKESTA</h3>
+                        <p class="catalog__description">Благодаря закругленной механике дизайн легко раскладывается в комфортную кровать.</p>
+                        <p class="catalog__price">68 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog5.png" alt="Стол NORMAN">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Купить в кредит">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="catalog__name">Стол NORMAN</h3>
+                        <p class="catalog__description">Практичный и стильный стол</p>
+                        <p class="catalog__price">40 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog6.png" alt="Диван NASTAN">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Купить в кредит">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="catalog__name">Диван NASTAN</h3>
+                        <p class="catalog__description">Мягкий диван с удобными подушками</p>
+                        <p class="catalog__price">80 000 руб.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="center footer__content">
+            <img class="footer__logo" src="img/logo.svg" alt="Интерьер">
+
+            <div class="footer__column">
+                <h2 class="footer__heading">Меню</h2>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__list-item"><a class="footer__link" href="index.html">Главная</a></li>
+                        <li class="footer__list-item"><a class="footer__link" href="catalog.html">Каталог</a></li>
+                        <li class="footer__list-item"><a class="footer__link" href="cart.html">Корзина</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="footer__column">
+                <h2 class="footer__heading">Контакты</h2>
+                <a class="footer__social-link" href="tel:+79088008080">+7 908 800 80 80</a>
+                <a class="footer__social-link" href="mailto:help@interier.com">help@interier.com</a>
+                <div class="footer__icons">
+                    <a class="footer__icon-link" href="https://vk.com/"><img src="img/vk.svg" alt="VK"></a>
+                    <a class="footer__icon-link" href="https://t.me/"><img src="img/telegram.svg" alt="Telegram"></a>
+                    <a class="footer__icon-link" href="https://dzen.ru/"><img src="img/dzen.svg" alt="Дзен"></a>
+                </div>
+            </div>
+
+            <form class="footer__subscribe">
+                <p class="footer__label">Получайте наши новости и обновления</p>
+                <input class="footer__email" type="email" placeholder="Ваш e-mail">
+                <button class="footer__button" type="submit">Подписаться</button>
+            </form>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+.footer {
+    padding: 32px 0 56px;
+    background-color: $color-light;
+
+    &__content {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 32px;
+    }
+
+    &__logo {
+        height: 24px;
+        filter: brightness(0);
+    }
+
+    &__heading {
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 1.2;
+        margin-bottom: 12px;
+    }
+
+    &__list-item {
+        margin-bottom: 8px;
+    }
+
+    &__link,
+    &__social-link {
+        font-size: 14px;
+        color: $color-gray;
+        text-decoration: none;
+        transition: $transition;
+
+        &:hover {
+            color: $color-black;
+        }
+    }
+
+    &__social-link {
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    &__icons {
+        display: flex;
+        gap: 12px;
+        margin-top: 8px;
+    }
+
+    &__icon-link img {
+        width: 18px;
+        height: 18px;
+        transition: $transition;
+    }
+
+    &__icon-link:hover img {
+        opacity: 0.65;
+    }
+
+    &__label {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    &__email {
+        display: block;
+        width: 260px;
+        height: 40px;
+        padding: 0 16px;
+        border: 1px solid $color-border;
+        border-radius: $radius;
+        background-color: $color-white;
+        font-size: 12px;
+        margin-bottom: 8px;
+
+        &::placeholder {
+            color: $color-border;
+        }
+    }
+
+    &__button {
+        display: block;
+        width: 260px;
+        height: 40px;
+        background-color: $color-muted;
+        border: none;
+        border-radius: $radius;
+        padding: 0 24px;
+        font-size: 12px;
+        cursor: pointer;
+        transition: $transition;
+
+        &:hover {
+            background-color: $color-border;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__content {
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        &__subscribe {
+            width: 260px;
+        }
+    }
+}

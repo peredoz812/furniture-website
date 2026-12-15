@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="center header__content">
+            <img class="header__logo" src="img/logo.svg" alt="Интерьер">
+            <input class="header__search" type="text" placeholder="Поиск">
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__list-item"><a class="header__link" href="catalog.html">Каталог</a></li>
+                    <li class="header__list-item"><a class="header__link" href="cart.html">Корзина</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-hero">
+            <div class="center">
+                <h1 class="catalog-hero__title">Каталог</h1>
+            </div>
+        </section>
+
+        <div class="catalog">
+            <div class="center">
+                <div class="catalog__toolbar">
+                    <nav class="breadcrumbs">
+                        <a class="breadcrumbs__link" href="index.html">Главная</a>
+                        <span class="breadcrumbs__separator">/</span>
+                        <span class="breadcrumbs__current">Каталог товаров</span>
+                    </nav>
+
+                    <div class="catalog__controls">
+                        <div class="catalog__filter-wrapper">
+                            <button class="catalog__filter" type="button">Фильтрация</button>
+                            <form class="filter" action="catalog.html" method="get">
+                                <div class="filter__content">
+                                    <div class="filter__column">
+                                        <fieldset class="filter__fieldset">
+                                            <legend class="filter__legend">Сроки доставки</legend>
+                                            <div class="filter__options">
+                                                <div class="radio">
+                                                    <input class="radio__input" type="radio" name="delivery" id="delivery-any" value="any" checked>
+                                                    <label class="radio__label" for="delivery-any">Неважно</label>
+                                                </div>
+                                                <div class="radio">
+                                                    <input class="radio__input" type="radio" name="delivery" id="delivery-today" value="today">
+                                                    <label class="radio__label" for="delivery-today">Сегодня</label>
+                                                </div>
+                                                <div class="radio">
+                                                    <input class="radio__input" type="radio" name="delivery" id="delivery-tomorrow" value="tomorrow">
+                                                    <label class="radio__label" for="delivery-tomorrow">Завтра</label>
+                                                </div>
+                                                <div class="radio">
+                                                    <input class="radio__input" type="radio" name="delivery" id="delivery-three" value="3-days">
+                                                    <label class="radio__label" for="delivery-three">До 3 дней</label>
+                                                </div>
+                                                <div class="radio">
+                                                    <input class="radio__input" type="radio" name="delivery" id="delivery-seven" value="7-days">
+                                                    <label class="radio__label" for="delivery-seven">До 7 дней</label>
+                                                </div>
+                                            </div>
+                                        </fieldset>
+                                        <fieldset class="filter__fieldset">
+                                            <legend class="filter__legend">Цена</legend>
+                                            <div class="range">
+                                                <label class="range__label" id="price-label" for="price-max">от 0 руб. до 100000 руб.</label>
+                                                <div class="range__slider">
+                                                    <input class="range__input" type="range" id="price-min" name="price-min" min="0" max="100000" value="0" step="100" aria-label="Минимальная цена" aria-describedby="price-label">
+                                                    <input class="range__input" type="range" id="price-max" name="price-max" min="0" max="100000" value="100000" step="100">
+                                                </div>
+                                            </div>
+                                        </fieldset>
+                                        <fieldset class="filter__fieldset">
+                                            <legend class="filter__legend">Цвет</legend>
+                                            <div class="filter__colors">
+                                                <div class="checkbox checkbox_white">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-white" value="white" aria-label="Белый">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-white"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_black">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-black" value="black" aria-label="Черный">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-black"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_gray">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-gray" value="gray" aria-label="Серый">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-gray"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_red">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-red" value="red" aria-label="Красный">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-red"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_orange">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-orange" value="orange" aria-label="Оранжевый">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-orange"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_yellow">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-yellow" value="yellow" aria-label="Желтый">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-yellow"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_green">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-green" value="green" aria-label="Зеленый">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-green"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_cyan">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-cyan" value="cyan" aria-label="Голубой">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-cyan"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_blue">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-blue" value="blue" aria-label="Синий">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-blue"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_purple">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-purple" value="purple" aria-label="Фиолетовый">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-purple"></label>
+                                                </div>
+                                                <div class="checkbox checkbox_pink">
+                                                    <input class="checkbox__input" type="checkbox" name="color" id="color-pink" value="pink" aria-label="Розовый">
+                                                    <label class="checkbox__label checkbox__label_color" for="color-pink"></label>
+                                                </div>
+                                            </div>
+                                        </fieldset>
+                                    </div>
+                                    <div class="filter__column">
+                                        <fieldset class="filter__fieldset">
+                                            <legend class="filter__legend">Тип комнаты</legend>
+                                            <div class="filter__options">
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-kitchen" value="kitchen">
+                                                    <label class="checkbox__label" for="room-kitchen">Кухня и столовая</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-bathroom" value="bathroom">
+                                                    <label class="checkbox__label" for="room-bathroom">Ванная комната</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-nursery" value="nursery">
+                                                    <label class="checkbox__label" for="room-nursery">Детская комната</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-office" value="office">
+                                                    <label class="checkbox__label" for="room-office">Домашний офис</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-living" value="living-room">
+                                                    <label class="checkbox__label" for="room-living">Гостиная</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-hallway" value="hallway">
+                                                    <label class="checkbox__label" for="room-hallway">Прихожая</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-bedroom" value="bedroom">
+                                                    <label class="checkbox__label" for="room-bedroom">Спальня</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-wardrobe" value="wardrobe">
+                                                    <label class="checkbox__label" for="room-wardrobe">Гардероб</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-country" value="country-house">
+                                                    <label class="checkbox__label" for="room-country">Дача</label>
+                                                </div>
+                                                <div class="checkbox">
+                                                    <input class="checkbox__input" type="checkbox" name="room" id="room-lighting" value="lighting">
+                                                    <label class="checkbox__label" for="room-lighting">Свет</label>
+                                                </div>
+                                            </div>
+                                        </fieldset>
+                                    </div>
+                                </div>
+                                <button class="filter__button" type="submit">Применить</button>
+                            </form>
+                        </div>
+                        <div class="catalog__sort-wrapper">
+                            <select class="catalog__sort">
+                                <option>Порядок: сперва новые</option>
+                                <option>По популярности</option>
+                                <option>Сначала старые</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="catalog__list">
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog7.png" alt="Кровать TATRAN">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Кровать TATRAN</h2>
+                        <p class="catalog__description">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+                        <p class="catalog__price">120 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog2.png" alt="Кресло VILORA">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Кресло VILORA</h2>
+                        <p class="catalog__description">Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и приятная на ощупь ткань.</p>
+                        <p class="catalog__price">21 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog9.png" alt="Стол MENU">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Стол MENU</h2>
+                        <p class="catalog__description">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                        <p class="catalog__price">34 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog8.png" alt="Диван ASKESTA">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Диван ASKESTA</h2>
+                        <p class="catalog__description">Благодаря закругленной механике диван легко раскладывается в комфортную кровать.</p>
+                        <p class="catalog__price">68 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog4.png" alt="Кресло LUNAR">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Кресло LUNAR</h2>
+                        <p class="catalog__description">Прекрасно переносит солнечные лучи, перепады влажности и любые осадки.</p>
+                        <p class="catalog__price">40 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog10.png" alt="Шкаф Nastan">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Шкаф Nastan</h2>
+                        <p class="catalog__description">Мебель может быть оснащена разнообразными системами подсветки.</p>
+                        <p class="catalog__price">80 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog7.png" alt="Кровать TATRAN">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Кровать TATRAN</h2>
+                        <p class="catalog__description">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+                        <p class="catalog__price">120 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog2.png" alt="Кресло VILORA">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Кресло VILORA</h2>
+                        <p class="catalog__description">Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и приятная на ощупь ткань.</p>
+                        <p class="catalog__price">21 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog9.png" alt="Стол MENU">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Стол MENU</h2>
+                        <p class="catalog__description">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                        <p class="catalog__price">34 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog8.png" alt="Диван ASKESTA">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Диван ASKESTA</h2>
+                        <p class="catalog__description">Благодаря закругленной механике диван легко раскладывается в комфортную кровать.</p>
+                        <p class="catalog__price">68 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog4.png" alt="Кресло LUNAR">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Кресло LUNAR</h2>
+                        <p class="catalog__description">Прекрасно переносит солнечные лучи, перепады влажности и любые осадки.</p>
+                        <p class="catalog__price">40 000 руб.</p>
+                    </article>
+
+                    <article class="catalog__card">
+                        <div class="catalog__photo">
+                            <img class="catalog__image" src="img/catalog10.png" alt="Шкаф Nastan">
+                            <div class="catalog__icons">
+                                <button class="catalog__icon" type="button" aria-label="Добавить в корзину">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                    </svg>
+                                </button>
+                                <button class="catalog__icon" type="button" aria-label="Добавить в избранное">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.3 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9A4.5 4.5 0 0 1 19.3 13Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <h2 class="catalog__name">Шкаф Nastan</h2>
+                        <p class="catalog__description">Мебель может быть оснащена разнообразными системами подсветки.</p>
+                        <p class="catalog__price">80 000 руб.</p>
+                    </article>
+                </div>
+
+                <button class="catalog__more" type="button">Показать ещё</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="center footer__content">
+            <img class="footer__logo" src="img/logo.svg" alt="Интерьер">
+
+            <div class="footer__column">
+                <h2 class="footer__heading">Меню</h2>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__list-item"><a class="footer__link" href="index.html">Главная</a></li>
+                        <li class="footer__list-item"><a class="footer__link" href="catalog.html">Каталог</a></li>
+                        <li class="footer__list-item"><a class="footer__link" href="cart.html">Корзина</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="footer__column">
+                <h2 class="footer__heading">Контакты</h2>
+                <a class="footer__social-link" href="tel:+79088008080">+7 908 800 80 80</a>
+                <a class="footer__social-link" href="mailto:help@interier.com">help@interier.com</a>
+                <div class="footer__icons">
+                    <a class="footer__icon-link" href="https://vk.com/"><img src="img/vk.svg" alt="VK"></a>
+                    <a class="footer__icon-link" href="https://t.me/"><img src="img/telegram.svg" alt="Telegram"></a>
+                    <a class="footer__icon-link" href="https://dzen.ru/"><img src="img/dzen.svg" alt="Дзен"></a>
+                </div>
+            </div>
+
+            <form class="footer__subscribe">
+                <p class="footer__label">Получайте наши новости и обновления</p>
+                <input class="footer__email" type="email" placeholder="Ваш e-mail">
+                <button class="footer__button" type="submit">Подписаться</button>
+            </form>
+        </div>
+    </footer>
+
+</body>
+</html>

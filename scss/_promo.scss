@@ -1,0 +1,64 @@
+.promo {
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 32px;
+    }
+
+    &__card {
+        position: relative;
+        width: calc((100% - 64px) / 3);
+
+        &:hover .catalog__icons {
+            opacity: 1;
+        }
+    }
+
+    &__image {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin-bottom: 12px;
+    }
+
+    &__name {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 29px;
+        margin-bottom: 8px;
+    }
+
+    &__description {
+        font-size: 12px;
+        line-height: 17px;
+        color: $color-gray;
+        margin-bottom: 12px;
+    }
+
+    &__price {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    &__price_current {
+        font-weight: 500;
+    }
+
+    &__price_old {
+        color: $color-gray;
+        text-decoration: line-through;
+        margin-left: 8px;
+    }
+
+    @media (max-width: 1024px) {
+        &__card {
+            width: calc((100% - 32px) / 2);
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__card {
+            width: 100%;
+        }
+    }
+}

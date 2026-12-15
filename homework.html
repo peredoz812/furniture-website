@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Домашнее задание: псевдоклассы, переходы и анимации</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6fa;
+            color: #2c3e50;
+            padding: 40px 20px 140px;
+        }
+
+        h1 {
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin-bottom: 16px;
+        }
+
+        .task {
+            max-width: 720px;
+            margin: 0 auto 24px;
+            padding: 24px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .hover-focus {
+            position: relative;
+            width: fit-content;
+            margin-bottom: 12px;
+            padding: 8px 44px;
+            border: 1px dashed #c4c4c4;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .hover-focus:hover,
+        .hover-focus:focus {
+            color: #e67e22;
+            outline: none;
+        }
+
+        .hover-focus::before,
+        .hover-focus::after {
+            content: "★";
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #3498db;
+        }
+
+        .hover-focus::before {
+            left: 14px;
+        }
+
+        .hover-focus::after {
+            right: 14px;
+        }
+
+        .list {
+            margin-bottom: 20px;
+            padding-left: 22px;
+        }
+
+        .list li {
+            padding: 6px 10px;
+        }
+
+        .list li:nth-child(even) {
+            background-color: #eaf2ff;
+            color: #1d5fa8;
+            font-weight: 700;
+        }
+
+        .block {
+            margin-bottom: 10px;
+            padding: 14px;
+            border: 1px solid #c4c4c4;
+            border-radius: 8px;
+            background-color: #ffffff;
+        }
+
+        .block:empty {
+            min-height: 48px;
+            border: 2px dashed #e74c3c;
+        }
+
+        .marked-list {
+            padding-left: 22px;
+        }
+
+        .marked-list li {
+            padding: 4px 0;
+        }
+
+        .marked-list li:not(:first-child)::marker {
+            color: #e74c3c;
+        }
+
+        .button {
+            padding: 12px 28px;
+            border: none;
+            border-radius: 8px;
+            background-color: #3498db;
+            color: #ffffff;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.4s ease;
+        }
+
+        .button:hover {
+            background-color: #2ecc71;
+        }
+
+        .transforms {
+            display: flex;
+            gap: 24px;
+        }
+
+        .transform {
+            width: 120px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            color: #ffffff;
+            transition: transform 0.4s ease;
+        }
+
+        .transform_rotate {
+            background-color: #3498db;
+        }
+
+        .transform_scale {
+            background-color: #9b59b6;
+        }
+
+        .transform_move {
+            background-color: #16a085;
+        }
+
+        .transform_rotate:hover {
+            transform: rotate(15deg);
+        }
+
+        .transform_scale:hover {
+            transform: scale(1.2);
+        }
+
+        .transform_move:hover {
+            transform: translate(20px, -20px);
+        }
+
+        .animated {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background-color: #9b59b6;
+            animation: move-right-back 2s ease-in-out infinite;
+        }
+
+        @keyframes move-right-back {
+            0% {
+                transform: translateX(0);
+            }
+
+            50% {
+                transform: translateX(100px);
+            }
+
+            100% {
+                transform: translateX(0);
+            }
+        }
+
+        .position-area {
+            position: relative;
+            height: 260px;
+            padding: 16px;
+            border: 1px dashed #c4c4c4;
+            border-radius: 12px;
+            background-color: #ffffff;
+        }
+
+        .position {
+            width: 150px;
+            padding: 12px;
+            border-radius: 8px;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .position_static {
+            position: static;
+            background-color: #95a5a6;
+        }
+
+        .position_relative {
+            position: relative;
+            top: 30px;
+            left: 60px;
+            z-index: 2;
+            background-color: #3498db;
+        }
+
+        .position_absolute {
+            position: absolute;
+            top: 110px;
+            left: 150px;
+            z-index: 3;
+            background-color: #e67e22;
+        }
+
+        .position_fixed {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            z-index: 10;
+            background-color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Домашнее задание</h1>
+
+    <section class="task">
+        <h2>Задача 1</h2>
+        <p class="hover-focus" tabindex="0">Параграф 1</p>
+        <p class="hover-focus" tabindex="0">Параграф 2</p>
+    </section>
+
+    <section class="task">
+        <h2>Задача 2</h2>
+        <ul class="list">
+            <li>Первый элемент списка</li>
+            <li>Второй элемент списка</li>
+            <li>Третий элемент списка</li>
+            <li>Четвёртый элемент списка</li>
+            <li>Пятый элемент списка</li>
+        </ul>
+
+        <div class="block">Блок с текстом</div>
+        <div class="block"></div>
+        <div class="block">Ещё один блок с текстом</div>
+    </section>
+
+    <section class="task">
+        <h2>Задача 3</h2>
+        <ul class="marked-list">
+            <li>Первый элемент</li>
+            <li>Второй элемент</li>
+            <li>Третий элемент</li>
+            <li>Четвёртый элемент</li>
+        </ul>
+    </section>
+
+    <section class="task">
+        <h2>Задача 4</h2>
+        <button class="button" type="button">Наведи на меня</button>
+    </section>
+
+    <section class="task">
+        <h2>Задача 5</h2>
+        <div class="transforms">
+            <div class="transform transform_rotate">Поворот</div>
+            <div class="transform transform_scale">Увеличение</div>
+            <div class="transform transform_move">Перемещение</div>
+        </div>
+    </section>
+
+    <section class="task">
+        <h2>Задача 6</h2>
+        <div class="animated"></div>
+    </section>
+
+    <section class="task">
+        <h2>Задача 7</h2>
+        <div class="position-area">
+            <div class="position position_static">static</div>
+            <div class="position position_relative">relative</div>
+            <div class="position position_absolute">absolute</div>
+            <div class="position position_fixed">fixed</div>
+        </div>
+    </section>
+
+</body>
+</html>

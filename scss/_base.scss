@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: $font-main;
+    color: $color-black;
+    background-color: $color-white;
+}
+
+input,
+button,
+select {
+    font: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.center {
+    max-width: $container;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.mebel,
+.promo,
+.catalog {
+    padding: 64px 0;
+}
+
+.mebel__title,
+.promo__title,
+.catalog__title {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 40px;
+    margin-bottom: 32px;
+}
+
+@media (max-width: 1024px) {
+    .center {
+        padding: 0 24px;
+    }
+}
+
+@media (max-width: 767px) {
+    .center {
+        padding: 0 16px;
+    }
+
+    .mebel,
+    .promo,
+    .catalog {
+        padding: 40px 0;
+    }
+
+    .mebel__title,
+    .promo__title,
+    .catalog__title {
+        font-size: 24px;
+        line-height: 30px;
+    }
+}

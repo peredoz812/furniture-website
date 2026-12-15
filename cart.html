@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интернет магазин</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="center header__content">
+            <img class="header__logo" src="img/logo.svg" alt="Интерьер">
+            <input class="header__search" type="text" placeholder="Поиск">
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__list-item"><a class="header__link" href="catalog.html">Каталог</a></li>
+                    <li class="header__list-item"><a class="header__link" href="cart.html">Корзина</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="top-cart">
+            <div class="center">
+                <h1 class="top-cart__title">Корзина</h1>
+            </div>
+        </div>
+
+        <div class="cart center">
+            <div class="cart__content">
+                <div class="cart__name-box">
+                    <p>Товар</p>
+                    <p>К-во</p>
+                </div>
+
+                <div class="cart__item">
+                    <div class="cart__left">
+                        <img class="cart__img" src="img/catalog3.png" alt="Стол MENU">
+                        <div class="cart__info">
+                            <p class="cart__name">Стол MENU</p>
+                            <p class="cart__description">Для того чтобы трапезничать было приятно, необходим правильный обеденный стол.</p>
+                            <p class="cart__price">34 000 руб.</p>
+                            <div class="cart__links">
+                                <a class="cart__link" href="#">Избранные</a>
+                                <a class="cart__link" href="#">Удалить</a>
+                            </div>
+                        </div>
+                        <input class="cart__input" type="number" value="1" min="1">
+                    </div>
+                </div>
+
+                <div class="cart__item">
+                    <div class="cart__left">
+                        <img class="cart__img" src="img/catalog6.png" alt="Диван NASTAN">
+                        <div class="cart__info">
+                            <p class="cart__name">Диван NASTAN</p>
+                            <p class="cart__description">Модель отличается простотой линий и форм, отсутствием броского декора.</p>
+                            <p class="cart__price">80 000 руб.</p>
+                            <div class="cart__links">
+                                <a class="cart__link" href="#">Избранные</a>
+                                <a class="cart__link" href="#">Удалить</a>
+                            </div>
+                        </div>
+                        <input class="cart__input" type="number" value="1" min="1">
+                    </div>
+                </div>
+
+                <div class="cart__button">
+                    <button type="button">Очистить корзину</button>
+                    <a href="catalog.html">Продолжить покупки</a>
+                </div>
+            </div>
+
+            <div class="cart__form">
+                <h2 class="cart__title">Оформление заказа</h2>
+                <div class="cart__contact">
+                    <input type="text" placeholder="Имя Фамилия">
+                    <input type="tel" placeholder="+ 7 904 000 80 80">
+                    <input type="text" placeholder="Адрес доставки">
+                </div>
+                <h3 class="cart__price-total">Итого: 128 000 руб.</h3>
+                <div class="cart__form-button">
+                    <button type="button">Оформить заказ</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="special-offers center">
+            <h2 class="special-offers__title">Специальные предложения</h2>
+            <div class="promo__list">
+                <article class="promo__card">
+                    <img class="promo__image" src="img/product1.png" alt="Люстра VODA">
+                    <h3 class="promo__name">Люстра VODA</h3>
+                    <p class="promo__description">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+                    <p class="promo__price">
+                        <span class="promo__price_current">45 000 руб.</span>
+                        <span class="promo__price_old">67 000 руб.</span>
+                    </p>
+                </article>
+
+                <article class="promo__card">
+                    <img class="promo__image" src="img/product2.png" alt="Диван RONALD">
+                    <h3 class="promo__name">Диван RONALD</h3>
+                    <p class="promo__description">Модель отличается простотой линий и форм, отсутствием броского декора.</p>
+                    <p class="promo__price">
+                        <span class="promo__price_current">156 000 руб.</span>
+                        <span class="promo__price_old">198 000 руб.</span>
+                    </p>
+                </article>
+
+                <article class="promo__card">
+                    <img class="promo__image" src="img/product3.png" alt="Комод VENT">
+                    <h3 class="promo__name">Комод VENT</h3>
+                    <p class="promo__description">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                    <p class="promo__price">
+                        <span class="promo__price_current">34 000 руб.</span>
+                        <span class="promo__price_old">45 000 руб.</span>
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="center footer__content">
+            <img class="footer__logo" src="img/logo.svg" alt="Интерьер">
+
+            <div class="footer__column">
+                <h2 class="footer__heading">Меню</h2>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__list-item"><a class="footer__link" href="index.html">Главная</a></li>
+                        <li class="footer__list-item"><a class="footer__link" href="catalog.html">Каталог</a></li>
+                        <li class="footer__list-item"><a class="footer__link" href="cart.html">Корзина</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="footer__column">
+                <h2 class="footer__heading">Контакты</h2>
+                <a class="footer__social-link" href="tel:+79088008080">+7 908 800 80 80</a>
+                <a class="footer__social-link" href="mailto:help@interier.com">help@interier.com</a>
+                <div class="footer__icons">
+                    <a class="footer__icon-link" href="https://vk.com/"><img src="img/vk.svg" alt="VK"></a>
+                    <a class="footer__icon-link" href="https://t.me/"><img src="img/telegram.svg" alt="Telegram"></a>
+                    <a class="footer__icon-link" href="https://dzen.ru/"><img src="img/dzen.svg" alt="Дзен"></a>
+                </div>
+            </div>
+
+            <form class="footer__subscribe">
+                <p class="footer__label">Получайте наши новости и обновления</p>
+                <input class="footer__email" type="email" placeholder="Ваш e-mail">
+                <button class="footer__button" type="submit">Подписаться</button>
+            </form>
+        </div>
+    </footer>
+
+</body>
+</html>

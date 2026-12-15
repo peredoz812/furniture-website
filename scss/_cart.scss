@@ -1,0 +1,308 @@
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/poppins-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('fonts/poppins-500.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('fonts/poppins-600.woff2') format('woff2');
+}
+
+.top-cart {
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    padding-top: 76px;
+    background-image: url('img/topcart.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    .center {
+        width: 100%;
+    }
+
+    @media (max-width: 767px) {
+        height: 240px;
+    }
+}
+
+.top-cart__title {
+    color: $color-white;
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 70px;
+    margin-top: 127px;
+
+    @media (max-width: 767px) {
+        font-size: 32px;
+        line-height: 40px;
+        margin-top: 96px;
+    }
+}
+
+.cart {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    align-items: start;
+    gap: 32px;
+    margin-top: 64px;
+
+    &__content {
+        grid-column: span 8;
+    }
+
+    &__name-box {
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 14px;
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    &__item {
+        border-top: 0.5px solid rgb(202, 205, 216);
+        padding-top: 25px;
+        padding-bottom: 32px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    &__left {
+        display: flex;
+        gap: 40px;
+        width: 100%;
+    }
+
+    &__img {
+        width: 212px;
+        height: 212px;
+        object-fit: cover;
+        display: block;
+    }
+
+    &__info {
+        max-width: 310px;
+    }
+
+    &__name {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 29px;
+        margin-bottom: 12px;
+    }
+
+    &__description {
+        font-size: 16px;
+        line-height: 24px;
+        color: $color-gray;
+        margin-bottom: 16px;
+    }
+
+    &__price {
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 26px;
+        margin-bottom: 16px;
+    }
+
+    &__links {
+        display: flex;
+        gap: 32px;
+    }
+
+    &__link {
+        font-size: 16px;
+        line-height: 24px;
+        color: $color-black;
+        text-decoration: underline;
+        transition: $transition;
+
+        &:hover {
+            color: $color-gray;
+        }
+    }
+
+    &__input {
+        border-radius: 6px;
+        background: rgb(247, 246, 246);
+        border: none;
+        width: 71px;
+        height: 51px;
+        font-family: $font-poppins;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 210%;
+        text-align: center;
+        margin-left: auto;
+    }
+
+    &__button {
+        display: flex;
+        gap: 12px;
+        margin-top: 40px;
+
+        button,
+        a {
+            display: inline-flex;
+            align-items: center;
+            height: 48px;
+            padding: 0 32px;
+            border: 1px solid $color-black;
+            border-radius: 24px;
+            background-color: transparent;
+            font-size: 16px;
+            color: $color-black;
+            text-decoration: none;
+            cursor: pointer;
+            transition: $transition;
+
+            &:hover {
+                background-color: $color-black;
+                color: $color-white;
+            }
+        }
+    }
+
+    &__form {
+        grid-column: span 4;
+        background-color: rgb(247, 246, 246);
+        border-radius: 16px;
+        padding: 0 25px 25px;
+        font-family: $font-poppins;
+    }
+
+    &__title {
+        font-family: $font-main;
+        color: $color-black;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 29px;
+        text-align: center;
+        margin-top: 42px;
+        margin-bottom: 35px;
+    }
+
+    &__contact {
+        display: flex;
+        flex-direction: column;
+
+        input {
+            border: none;
+            border-bottom: 1px solid $color-border;
+            background-color: transparent;
+            padding: 0 0 9px;
+            margin-bottom: 42px;
+            font-size: 16px;
+            line-height: 24px;
+            color: $color-black;
+            outline: none;
+
+            &::placeholder {
+                color: $color-black;
+            }
+        }
+    }
+
+    &__price-total {
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 29px;
+        text-align: center;
+        margin-bottom: 28px;
+    }
+
+    &__form-button button {
+        width: 100%;
+        height: 48px;
+        border: 1px solid $color-black;
+        border-radius: 24px;
+        background-color: transparent;
+        font-size: 16px;
+        color: $color-black;
+        cursor: pointer;
+        transition: $transition;
+
+        &:hover {
+            background-color: $color-black;
+            color: $color-white;
+        }
+    }
+
+    @media (max-width: 1024px) {
+        gap: 16px;
+
+        &__content,
+        &__form {
+            grid-column: span 12;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__button {
+            flex-wrap: wrap;
+
+            button,
+            a {
+                padding: 0 16px;
+            }
+        }
+
+        &__left {
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        &__img {
+            width: 110px;
+            height: 110px;
+        }
+
+        &__input {
+            margin-left: 0;
+        }
+    }
+}
+
+.special-offers {
+    padding-bottom: 64px;
+
+    &__title {
+        font-size: 64px;
+        font-weight: 600;
+        line-height: 70px;
+        margin-top: 127px;
+        margin-bottom: 64px;
+    }
+
+    @media (max-width: 1024px) {
+        &__title {
+            font-size: 48px;
+            line-height: 56px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__title {
+            font-size: 32px;
+            line-height: 40px;
+            margin-top: 64px;
+            margin-bottom: 32px;
+        }
+    }
+}
