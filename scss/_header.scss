@@ -15,11 +15,24 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
+        padding: 0 24px;
+        position: relative;
         border-bottom: 1px solid $color-white;
+    }
+
+    &__logo-link {
+        display: block;
+        flex-shrink: 0;
+        line-height: 0;
     }
 
     &__logo {
         height: 24px;
+    }
+
+    &__menu-toggle,
+    &__menu-button {
+        display: none;
     }
 
     &__search {
@@ -53,17 +66,103 @@
         }
     }
 
+    @media (max-width: 1024px) {
+        &__content {
+            padding: 0 24px;
+        }
+    }
+
     @media (max-width: 767px) {
         &__content {
             gap: 12px;
+            padding: 0 16px;
+            border-bottom: none;
+        }
+
+        &__menu-toggle {
+            position: absolute;
+            top: 0;
+            left: -10000px;
+            display: block;
+            width: 1px;
+            height: 1px;
+            margin: -1px;
+            overflow: hidden;
+            clip-path: inset(50%);
+            white-space: nowrap;
+        }
+
+        &__menu-button {
+            display: flex;
+            width: 24px;
+            height: 18px;
+            margin-left: auto;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+
+            &::before,
+            &::after,
+            span {
+                content: "";
+                display: block;
+                width: 24px;
+                height: 2px;
+                background-color: $color-white;
+                transition: $transition;
+            }
+        }
+
+        &__menu-toggle:focus-visible + &__menu-button {
+            outline: 2px solid $color-white;
+            outline-offset: 4px;
+        }
+
+        &__menu-toggle:checked + &__menu-button {
+            &::before {
+                transform: translateY(8px) rotate(45deg);
+            }
+
+            span {
+                opacity: 0;
+            }
+
+            &::after {
+                transform: translateY(-8px) rotate(-45deg);
+            }
         }
 
         &__search {
             display: none;
         }
 
+        &__nav {
+            position: absolute;
+            top: 100%;
+            right: 16px;
+            z-index: 1;
+            min-width: 160px;
+            padding: 16px 24px;
+            background-color: rgba(0, 0, 0, 0.9);
+            visibility: hidden;
+            opacity: 0;
+            pointer-events: none;
+            transition: $transition;
+        }
+
+        &__menu-toggle:checked ~ &__nav {
+            visibility: visible;
+            opacity: 1;
+            pointer-events: auto;
+        }
+
         &__list {
-            gap: 12px;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        &__link {
+            font-size: 16px;
         }
     }
 }

@@ -13,7 +13,11 @@
 
     <header class="header">
         <div class="center header__content">
-            <img class="header__logo" src="img/logo.svg" alt="Интерьер">
+            <a class="header__logo-link" href="index.html">
+                <img class="header__logo" src="img/logo.svg" alt="Интерьер">
+            </a>
+            <input class="header__menu-toggle" type="checkbox" id="menu-toggle" aria-label="Открыть меню">
+            <label class="header__menu-button" for="menu-toggle" aria-hidden="true"><span></span></label>
             <input class="header__search" type="text" placeholder="Поиск">
             <nav class="header__nav">
                 <ul class="header__list">
@@ -465,8 +469,6 @@
 
     <footer class="footer">
         <div class="center footer__content">
-            <img class="footer__logo" src="img/logo.svg" alt="Интерьер">
-
             <div class="footer__column">
                 <h2 class="footer__heading">Меню</h2>
                 <nav class="footer__nav">

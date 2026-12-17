@@ -37,21 +37,25 @@
     }
 
     @media (max-width: 767px) {
-        height: 240px;
+        height: 400px;
     }
 }
 
 .top-cart__title {
+    width: fit-content;
+    max-width: 100%;
     color: $color-white;
     font-size: 64px;
     font-weight: 600;
     line-height: 70px;
-    margin-top: 127px;
+    margin-top: 128px;
 
     @media (max-width: 767px) {
-        font-size: 32px;
-        line-height: 40px;
-        margin-top: 96px;
+        width: 100%;
+        font-size: 48px;
+        line-height: 59px;
+        text-align: center;
+        margin-top: 95px;
     }
 }
 
@@ -264,8 +268,10 @@
         }
 
         &__left {
+            display: grid;
+            grid-template-columns: 110px minmax(0, 1fr);
+            align-items: start;
             gap: 16px;
-            flex-wrap: wrap;
         }
 
         &__img {
@@ -273,7 +279,19 @@
             height: 110px;
         }
 
+        &__info {
+            max-width: none;
+            min-width: 0;
+        }
+
+        &__links {
+            flex-wrap: wrap;
+            gap: 8px 16px;
+        }
+
         &__input {
+            grid-column: 2;
+            justify-self: end;
             margin-left: 0;
         }
     }
